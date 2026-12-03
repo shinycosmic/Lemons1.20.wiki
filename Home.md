@@ -10,7 +10,7 @@ Here you will find information on each of the 87 animals present in the mod as o
 
 **Modrinth Download**: https://modrinth.com/mod/wildlife-explorers
 
-**IMPORTANT** The above are the **ONLY** official download links for the mod. Do not download it off any other site that claims to directly host the file.
+**IMPORTANT** The above are the **ONLY** official download links for the mod. Downloading from other sources could be risky
 
 
 ***
